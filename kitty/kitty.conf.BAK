@@ -1,0 +1,98 @@
+# Font
+
+#font_family NotoSansMono Nerd Font
+#font_size 14
+
+#font_family Iosevka Nerd Font
+#font_size 14.5
+
+font_family JetBrainsMono Nerd Font
+font_size 14
+enable_ligatures yes
+
+# Better symbol alignment
+# symbol_map U+E000-U+F8FF JetBrainsMono Nerd Font
+
+# Window
+scrollback_lines 10000
+window_padding_width 20
+remember_window_size no
+confirm_os_window_close 0
+hide_window_decorations yes
+
+# Rendering
+enable_audio_bell no
+cursor_shape beam
+cursor_blink_interval 0.5
+
+# Transparency
+background_opacity 0.8
+
+# Tabs
+tab_bar_style powerline
+tab_powerline_style slanted
+
+tab_title_template "{index}: {title}"
+
+# Mouse
+mouse_hide_wait 3.0
+
+# Clipboard
+clipboard_control write-clipboard read-clipboard
+
+map ctrl+shift+c copy_to_clipboard
+map ctrl+shift+v paste_from_clipboard
+
+# Controls/Tabs
+map alt+enter new_window
+map alt+t new_tab
+map alt+w close_tab
+
+map alt+right next_tab
+map alt+left previous_tab
+
+# Controls/Font resizing
+map alt+equal change_font_size all +1.0
+map alt+minus change_font_size all -1.0
+map alt+0 change_font_size all 0
+
+# Controls/Misc
+map alt+f5 load_config_file
+
+# Jump to tabs with Alt+number
+map alt+1 goto_tab 1
+map alt+2 goto_tab 2
+map alt+3 goto_tab 3
+map alt+4 goto_tab 4
+map alt+5 goto_tab 5
+map alt+6 goto_tab 6
+map alt+7 goto_tab 7
+map alt+8 goto_tab 8
+map alt+9 goto_tab 9
+
+# Theme
+background #1D2021
+foreground #EBDBB2
+
+selection_background #585b70
+selection_foreground #ffffff
+
+cursor #f5e0e6
+
+# Theme/tabs
+active_tab_foreground #ccd6f4
+active_tab_background #313131
+active_tab_font_style bold
+
+inactive_tab_foreground #ccd6f4
+inactive_tab_background #1D2021
+inactive_tab_font_style normal
+
+# Misc
+allow_remote_control yes
+
+map media_play discard_event
+map media_pause discard_event
+map media_play_pause discard_event
+map media_track_next discard_event
+map media_track_previous discard_event
