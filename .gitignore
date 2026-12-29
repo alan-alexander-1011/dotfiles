@@ -1,0 +1,17 @@
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+env/
+
+# temporary / backup files
+*.bak
+*.backup
+*.old
+*~
+*.swp
+*.swo
+*.tmp
+*.log
