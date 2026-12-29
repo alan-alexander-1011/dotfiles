@@ -15,3 +15,9 @@ env/
 *.swo
 *.tmp
 *.log
+
+# darktable
+darktable/library.db*
+darktable/data.db*
+darktable/models
+
