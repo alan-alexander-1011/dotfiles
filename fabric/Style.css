@@ -1,0 +1,209 @@
+/* color palette 
+:root {
+    --background: rgba(30, 30, 46, 0.8);
+    --background-alt: #313244;
+
+    --foreground: #CDD6F4;
+    --disabled: #6C7086;
+
+    --primary: #89B4FA;
+    --secondary: #94E2D5;
+    --alert: #F38BA8;
+    --success: #A6E3A1;
+
+    --surface0: #313244;
+    --surface1: #45475A;
+    --surface2: #585B70;
+
+    --mauve: #CBA6F7;
+    --lavender: #B4BEFE;
+    --yellow: #F9E2AF;
+    --peach: #FAB387;
+    --teal: #94E2D5;
+    --rosewater: #F5E0DC;
+}
+*/
+
+@define-color barbackground rgba(40, 40, 40, 0.0);
+@define-color background rgba(30, 30, 30, 0.4);
+@define-color background-alt #313244;
+
+@define-color foreground #CDD6F4;
+@define-color disabled #6C7086;
+
+/*
+@define-color primary #89B4FA;
+@define-color secondary #94E2D5;
+*/
+
+@define-color primary #7DAEA3;
+@define-color secondary #A9B665;
+
+@define-color alert #F38BA8;
+@define-color success #A6E3A1;
+
+/*
+@define-color surface0 #313244;
+@define-color surface1 #45475A;
+@define-color surface2 #585B70;
+@define-color surface3 #6C7086;
+@define-color surface4 #7F849C;
+@define-color surface5 #9399B2;
+*/
+
+@define-color surface0 #32302F;
+@define-color surface1 #3C3836;
+@define-color surface2 #504945;
+@define-color surface3 #665C54;
+@define-color surface4 #7C6F64;
+@define-color surface5 #928374;
+
+@define-color mauve #CBA6F7;
+@define-color lavender #B4BEFE;
+@define-color yellow #F9E2AF;
+@define-color peach #FAB387;
+@define-color teal #94E2D5;
+@define-color rosewater #F5E0DC;
+
+@define-color gruvbox-yellow-dark #D79921;
+
+
+/* START OF STYLING*/
+
+/* for the elements*/
+
+button {border: none; box-shadow: none;}
+label {border:none; color: @foreground;
+    font-family: "Rubik", "Noto Sans", "JetBrainsMono Nerd Font Mono";
+}
+
+scale trough {
+    background-color: @disabled;
+    border: none;
+    min-height: 10px;
+    border-radius: 4px;
+}
+
+scale trough highlight {
+    background-color: @primary;
+    border: none;
+}
+
+scale slider {
+    background: transparent;
+    box-shadow: none;
+    border: none;
+    min-width: 0;
+    min-height: 0;
+    padding: 0;
+}
+
+/* for the bar */
+
+#bar {background: transparent;}
+
+#bar-box {
+    background: @barbackground;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+
+
+/* for the music widget on the bar */
+#music {padding: 0px 10px;}
+
+
+
+/* for the dashboard */
+
+#dashboard {background: transparent;}
+
+#dashboard-box {
+    background: transparent; 
+    /*padding: 15px 15px 15px 15px; */
+    margin: 15px 15px 0px 0px;
+}
+
+
+
+/* for the sections of the bar */
+
+#start-container {
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+    background: @background;
+    border-radius: 5px;
+}
+
+#center-container {
+    background: @background;
+    border-radius: 5px;
+}
+
+#end-container {
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+    background: @background;
+    border-radius: 5px;
+}
+
+
+
+/* for the separator for the bar*/
+
+#separator, #inv-separator {
+    font-size: 18px;
+    color: @foreground;
+}
+
+
+
+/* for the dashboard button */
+#dashboard-btn {
+    background: transparent;
+    padding: 0px 20px;
+}
+
+#dashboard-btn-label {
+    font-size: 25px;
+    color: @gruvbox-yellow-dark;
+}
+
+
+
+/* for the dashboard music widget */
+#dashboard-music, #dashboard-quick-settings {
+    min-width: 450px;
+    background: @background;
+    padding: 15px;
+    border: 2px solid @surface0;
+    border-radius: 7px;
+}
+
+#dashboard-music-title {
+    font-size: 30px;
+}
+
+#dashboard-music-artist {
+    color: @surface4;
+}
+
+#dashboard-music-prev-button,
+#dashboard-music-play-pause-button,
+#dashboard-music-next-button {
+    background: @surface0;
+    min-width: 100px;
+}
+
+
+
+/* for the active window icon */
+#window-icon {}
+
+
+
+/* for the datetime */
+#dtime {
+    background: transparent;
+}
